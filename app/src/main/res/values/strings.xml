@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Grama Sethu</string>
+    <string name="maps_key_placeholder">Add Google Maps key in gradle.properties</string>
+</resources>

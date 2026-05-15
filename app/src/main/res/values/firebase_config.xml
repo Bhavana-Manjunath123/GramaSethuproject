@@ -1,0 +1,9 @@
+<resources>
+    <!-- Replace these placeholders with values from your Firebase Android app settings. -->
+    <string name="google_app_id">1:1030897965914:android:48d1b83349b4cdca9d7163</string>
+    <string name="google_api_key">AIzaSyAKITmmmajp-CVRE-QENULZ21Vb6-t3oFE</string>
+    <string name="firebase_database_url">https://gramasethu-496207-default-rtdb.asia-southeast1.firebasedatabase.app
+    </string>
+    <string name="google_storage_bucket">gramasethu-496207.firebasestorage.app</string>
+    <string name="project_id">gramasethu-496207</string>
+</resources>
